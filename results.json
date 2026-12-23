@@ -1,0 +1,42 @@
+{
+ "results": {
+  "rules only": {
+   "precision": 1.0,
+   "recall": 0.267,
+   "false_positive_rate": 0.0,
+   "tp": 16,
+   "fp": 0,
+   "fn": 44,
+   "tn": 56
+  },
+  "classifier, cut 0.5": {
+   "precision": 1.0,
+   "recall": 0.85,
+   "false_positive_rate": 0.0,
+   "tp": 51,
+   "fp": 0,
+   "fn": 9,
+   "tn": 56
+  },
+  "classifier, cut 0.78 (max 2% FP on train)": {
+   "precision": 1.0,
+   "recall": 0.65,
+   "false_positive_rate": 0.0,
+   "tp": 39,
+   "fp": 0,
+   "fn": 21,
+   "tn": 56
+  },
+  "rules OR classifier at that cut": {
+   "precision": 1.0,
+   "recall": 0.683,
+   "false_positive_rate": 0.0,
+   "tp": 41,
+   "fp": 0,
+   "fn": 19,
+   "tn": 56
+  }
+ },
+ "ms_per_message": 0.66,
+ "test_rows": 116
+}
